@@ -2,7 +2,7 @@
 ## Introduction
 When working with command line applications, you can color the text and background by writing ANSI escape sequences to the stream. This package allows you to specify the settings you want, and it will generate the escape sequence for you.
 ## Requirements
-* PHP 5.3.0 or later to run this package.
+* PHP 5.3.0 or later to use this package.
 * To actually see the colors, your application needs to be ran from a console that supports ANSI escape sequences. These include:
     - Most UNIX/Linux distributions.
     - Some inner consoles in some IDEs (e.g. the console in NetBeans)
