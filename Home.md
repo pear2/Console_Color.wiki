@@ -1,1 +1,3 @@
-Welcome to the Console_Color wiki!
+# Contents
+## [Getting started](wiki/Getting-started)
+installation and the like.
