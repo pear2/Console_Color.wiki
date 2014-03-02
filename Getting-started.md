@@ -6,7 +6,7 @@ When working with command line applications, you can color the text and backgrou
 * To actually see the colors, your application needs to be ran from a console that supports ANSI escape sequences. These include:
     - Most UNIX/Linux distributions.
     - Some inner consoles in some IDEs (e.g. the console in NetBeans)
-    - Windows' command prompt, but only when ANSICON is installed.
+    - Windows' command prompt, but only when [ANSICON](http://adoxa.hostmyway.net/ansicon/) is installed.
 
 ## Installation
 ### Direct PHAR usage
