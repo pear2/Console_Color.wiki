@@ -6,7 +6,7 @@ When working with command line applications, you can color the text and backgrou
 * To actually see the colors, your application needs to be ran from a console that supports ANSI escape sequences. These include:
     - Most UNIX/Linux distributions.
     - Some inner consoles in some IDEs (e.g. the console in NetBeans)
-    - Windows' command prompt, but only when [ANSICON](http://ansicon.adoxa.vze.com/) is installed.
+    - Windows' command prompt, but only when [ANSICON](https://github.com/adoxa/ansicon) is installed.
 
 ## Installation
 ### Direct PHAR usage
@@ -36,17 +36,20 @@ pear channel-discover pear2.php.net
 and only then install PEAR2_Console_Color with
 
 ```sh
-pear install pear2/PEAR2_Console_Color
+pear install pear2.php.net/PEAR2_Console_Color
+```
+
+though you can omit the first step if you have ever previously called
+
+```sh
+pear config-set auto_discover 1
 ```
 
 ### Installation with [Composer](http://getcomposer.org/)
-This package is [available from packagist.org](https://packagist.org/packages/pear2/console_color), so all you have to have the following as part of your composer.json file:
-```json
-{
-    "require": {
-        "pear2/console_color": ">=1.0.0"
-    }
-}
+This package is [available from packagist.org](https://packagist.org/packages/pear2/console_color), so all you have to do is call
+
+```sh
+composer require pear2/console_color
 ```
 
 ### Manual installation
